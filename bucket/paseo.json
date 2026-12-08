@@ -1,5 +1,5 @@
 {
-    "version": "0.19.3",
+    "version": "0.20.1",
     "description": "Desktop client for orchestrating multiple coding agents (Claude Code, Codex, Copilot, OpenCode, Pi)",
     "homepage": "https://paseo.sh",
     "license": "Apache-2.0",
@@ -9,16 +9,16 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/getpaseo/paseo/releases/download/v0.19.3/Paseo-Setup-0.19.3-x64.exe#/dl.7z",
-            "hash": "sha512:5be18a04522e35f37ab381ba3dbc04b8161fee3245b2a3f8b016493ce489dda6e618c6ef3ca73da54577f5adb1e9493d96abb76c5042e88ab64a79fafc2e0a0d",
+            "url": "https://github.com/getpaseo/paseo/releases/download/v0.20.1/Paseo-Setup-0.20.1-x64.exe#/dl.7z",
+            "hash": "sha512:0fe7e59f458ca3e7651acfc015e2110d68f24b9d74ec74e3f1c0d0f49c860d9e17078e056da28e425b01925142cb752632b2e074bfa058dc1b283763e7824317",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
             ]
         },
         "arm64": {
-            "url": "https://github.com/getpaseo/paseo/releases/download/v0.19.3/Paseo-Setup-0.19.3-arm64.exe#/dl.7z",
-            "hash": "sha512:bedf8fab580f8791cedea140679a84a9e0a719382c4a38214644b748823ab750561256bfb45eebb06ba036980311434016fc2c8fb375f4556aa8649bccdc31aa",
+            "url": "https://github.com/getpaseo/paseo/releases/download/v0.20.1/Paseo-Setup-0.20.1-arm64.exe#/dl.7z",
+            "hash": "sha512:8554c2be5536bbc0ec8bdfd14aa1f9cd53c6cb824fceaa46d3bde7963681e47eb6f64baea7ed6ee504acfd8d58be77eb51196ddfef3a6ee5b30818ef93ec59cb",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
