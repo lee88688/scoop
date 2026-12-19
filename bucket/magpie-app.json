@@ -1,5 +1,5 @@
 {
-    "version": "0.1.6687",
+    "version": "0.1.6738",
     "description": "Pick the model every AI coding agent uses - Claude Code, Codex, Gemini CLI and more - from the system tray",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6687/magpie-windows-amd64.exe#/magpie.exe",
-            "hash": "b5fdd149a29dd8b38dc611f3faeff750618d8a7a5f80e851147b06abb2f0e97d"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6738/magpie-windows-amd64.exe#/magpie.exe",
+            "hash": "366ee6b469a1d656ca019ca5657f4b2966983e17bd46b64c68d9ad620bb1330d"
         },
         "arm64": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6687/magpie-windows-arm64.exe#/magpie.exe",
-            "hash": "78f43b9935ba00183050a8b7769978e90e483e803ea49b3ad0a0968dce9a8e72"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6738/magpie-windows-arm64.exe#/magpie.exe",
+            "hash": "9b9b3252d9eff84c7032fc501fd1764bce9a9e586c13671afc7fff3da474a06c"
         }
     },
     "shortcuts": [
