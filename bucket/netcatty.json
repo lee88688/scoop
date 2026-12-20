@@ -1,12 +1,12 @@
 {
-    "version": "1.2.3",
+    "version": "1.2.4",
     "description": "AI-powered SSH client, SFTP browser & terminal manager",
     "homepage": "https://netcatty.app",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/binaricat/Netcatty/releases/download/v1.2.3/Netcatty-1.2.3-win-x64.exe#/dl.7z",
-            "hash": "sha512:d22113ff7242ab12d0359d762a974f3d4a46160d24ab6a0953f3c306a7e9f12b6366f0931df1fda99ea7176f6fe9fe794da7cfb5e4f88214c7a1ca78b6088315",
+            "url": "https://github.com/binaricat/Netcatty/releases/download/v1.2.4/Netcatty-1.2.4-win-x64.exe#/dl.7z",
+            "hash": "sha512:5cabb5c53cdc6bf5c0bbe7f96ed9c8b29673fc201e193ec88b881c5c8bc947d19dcae3f031067f23e4bb2e80fb5cea7f79c994aad97fc8f7f6b8afd5659c5ff1",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
