@@ -1,5 +1,5 @@
 {
-    "version": "0.1.8292",
+    "version": "0.1.8309",
     "description": "Terminal-only build of magpie: pick the model every AI coding agent uses - Claude Code, Codex, Gemini CLI and more - and run its local gateway",
     "homepage": "https://usemagpie.ai",
     "license": "MIT",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.8292/magpie-cli-windows-amd64.exe#/magpie.exe",
-            "hash": "5b8b26644a30e10d406cf24a9936a0d5d769d4745c6dc4e850c359383dbedede"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.8309/magpie-cli-windows-amd64.exe#/magpie.exe",
+            "hash": "15bfcaf25ff2f9ff4a9752a26b2866003ba5aeb10f21056284ac71871494f318"
         },
         "arm64": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.8292/magpie-cli-windows-arm64.exe#/magpie.exe",
-            "hash": "ed747d64d8002108abff28b549befb2fe9f5883afaf9d24abb6e22de77670a01"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.8309/magpie-cli-windows-arm64.exe#/magpie.exe",
+            "hash": "916dcd22fceaab3d3c8425b8fac2aa62f18901c25477a36778541cb872fb2345"
         }
     },
     "bin": "magpie.exe",
